@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "Title": {
+      "settingTitle": "Setting - Elight Vendor Center",
+      "profile": "Vendor Profile - Elight Vendor Center",
+      "account": "Account Setting - Elight Vendor Center",
+      "login": "Elight Vendor Center | Login",
+      "signup": "Elight Vendor Center | Signup",
+      "publish": "Add Product - Elight Vendor Center"
+    },
+    "Description": {}
+  },
+  "Vendor": {
+    "Login": {
+      "Title": "Login with Password",
+      "Placeholder": {
+        "username": "Email/Mobile Number",
+        "password": "Password"
+      },
+      "Footer": {
+        "reset": "Reset Password",
+        "create_new": "Create an new account"
+      },
+      "Button": {
+        "login": "Login"
+      }
+    },
+    "Signup": {
+      "Title": "Signup as a Vendor",
+      "Placeholder": {
+        "email": "Enter Email Address"
+      },
+      "Footer": { "login": "Already have an account? Click to login" },
+      "Button": {
+        "verify": "Verify with Email"
+      },
+
+      "VerifyOTP": {
+        "Title": "Verify Code",
+        "Description": {
+          "sent_to": "Enter the 6-digit code sent to:",
+          "sent_email": "in Email",
+          "not_receive": "Did not receive the code?"
+        },
+        "Placeholder": {
+          "code": "6 digit code",
+          "password": "Password",
+          "cpassword": "Confirm Password"
+        },
+        "Footer": {
+          "not_receive": "Did not receive the code?"
+        },
+        "Button": {
+          "next": "Next",
+          "back": "Back",
+          "send": "send"
+        }
+      },
+      "StoreInfo": {
+        "Title": "Store Name",
+        "Placeholder": {
+          "store_name": "Store Name",
+          "mobile": "Enter Mobile Number",
+          "vendor_name": "Enter Username"
+        },
+        "Button": {
+          "next": "Next",
+          "back": "Back"
+        }
+      }
+    },
+    "Reset": {
+      "Title": "Reset Password",
+      "Placeholder": {
+        "email": "Email"
+      },
+      "Button": {
+        "send": "Send OTP via Email",
+        "back": "Back"
+      }
+    },
+    "Password": {
+      "Title": "Set Password",
+      "Placeholder": {
+        "code": "6 digit code",
+        "password": "Password",
+        "cpassword": "Confirm Password"
+      },
+      "Button": {
+        "change": "Change Password",
+        "back": "Back"
+      }
+    }
+  },
+  "Product": {
+    "Publish": {
+      "Breadcrumb": {
+        "home": "Home",
+        "manage": "Manage Product",
+        "add": "Add Product"
+      },
+      "Title": {
+        "basic": "Basic Information",
+        "specification": "Product Specification",
+        "price": "Price, Stock & Variants",
+        "description": "Product Description",
+        "shipping": "Shipping & Warranty"
+      },
+      "Label": {
+        "name": "Product Name",
+        "category": "Category",
+        "images": "Product Images",
+        "video": "Video"
+      },
+      "Placeholder": {
+        "name": "Ex. Nikon Coolpix A300 Digital Camera"
+      },
+      "Button": {
+        "submit": "Submit",
+        "cancel": "Cancel",
+        "locale_change": "Set Multiple Languages"
+      }
+    }
+  },
+  "Setting": {
+    "Index": {
+      "Breadcrumb": {
+        "home": "Home",
+        "setting": "Setting"
+      },
+      "Label": {
+        "vendor_id": "Vendor ID",
+        "store_url": "Store URL"
+      }
+    },
+    "Profile": {
+      "Breadcrumb": {
+        "home": "Home",
+        "setting": "Setting",
+        "profile": "Vendor Profile"
+      },
+      "Label": {
+        "vendor_id": "ID Vendor",
+        "vendor_name": "Name",
+        "email": "Email",
+        "phone": "Phone Number",
+        "store_name": "Store Name"
+      }
+    },
+    "Account_Setting": {
+      "Breadcrumb": {
+        "home": "Home",
+        "setting": "Setting",
+        "account_setting": "Account Setting"
+      },
+      "Label": {
+        "login_email": "Login Email Address",
+        "login_phone": "Login Phone Number",
+        "password": "Password"
+      }
+    },
+    "Business": {
+      "Breadcrumb": {
+        "home": "Home",
+        "setting": "Setting",
+        "business": "Business Information"
+      },
+      "Label": {
+        "vendor_type": "Vendor Type"
+      }
+    }
+  }
+}

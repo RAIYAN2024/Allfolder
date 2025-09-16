@@ -1,0 +1,11 @@
+import vendorControllers from "@/controllers/vendorControllers";
+import { loginRateLimiter } from "@/middleware/Limit";
+import { VerifyAuth } from "@/middleware/VerifyAuth";
+import { Router } from "express";
+const router = Router();
+router.post("/vendor/send-otp", vendorControllers.SendOTP);
+router.post("/vendor/verify-otp", vendorControllers.VerifyOTP);
+router.post("/vendor/signup", vendorControllers.Signup);
+router.post("/vendor/login", loginRateLimiter, vendorControllers.Login);
+router.get("/vendor/profile", VerifyAuth, vendorControllers.GetProfile);
+export default router;

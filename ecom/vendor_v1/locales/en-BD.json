@@ -1,0 +1,115 @@
+{
+  "Sidebar": {
+    "Title": {
+      "products": "Products",
+      "orders": "Orders and Reviews",
+      "marketing": "Marketing Center",
+      "data_insight": "Data Insight",
+      "learn_grow": "Learn and Grow",
+      "store": "Store",
+      "finance": "Finance",
+      "support": "Support",
+      "my_account": "My Account"
+    },
+    "Sub_Title": {
+      "products": {
+        "manage": "Manage Products",
+        "add": "Add New Product"
+      },
+      "orders": {
+        "orders": "Orders",
+        "returns": "Returns Orders",
+        "reviews": "Reviews"
+      },
+      "marketing": {
+        "campaign": "Campaign",
+        "flash_sales": "Flash Sales"
+      },
+      "data_insight": {
+        "account_health": "Account Health"
+      },
+      "learn_grow": {
+        "academy": "Academy"
+      },
+      "store": {
+        "store_settings": "Store Settings"
+      },
+      "finance": {
+        "my_income": "My Income"
+      },
+      "support": {
+        "help_center": "Help Center",
+        "live_chat": "Live Chat"
+      },
+      "my_account": {
+        "settings": "Settings",
+        "account_settings": "Account Settings",
+        "chat_settings": "Chat Settings"
+      }
+    },
+    "NavFooter": {
+      "my_account": "My Account",
+      "settings": "Settings",
+      "profile": "Profile",
+      "account_setting": "Account Settings",
+      "chat_setting": "Chat Settings",
+      "logout": "Logout"
+    }
+  },
+  "Auth": {
+    "Login": {
+      "Title": "Login with Password",
+      "Placeholder": {
+        "username": "Email or Phone Number",
+        "password": "Password"
+      },
+      "Button": "Login",
+      "Footer": {
+        "new_account": "Don't have an account yet?",
+        "link": "Sign Up",
+        "reset": "Reset Password"
+      }
+    },
+    "Signup": {
+      "Tabs_1": {
+        "Title": "Sign up as a Elight vendor",
+        "Subtitle": "Sign up as a vendor to get started",
+        "Placeholder": {
+          "email": "Enter your email"
+        },
+        "Button": "Verify with EMAIL",
+        "Footer": {
+          "have_account": "Already have an account?",
+          "link": "Click to login"
+        }
+      }
+    },
+    "Privacy": {
+      "terms": "Terms & Conditions",
+      "privacy": "Privacy Policy",
+      "and": "and",
+      "click_login": "By clicking Login, you agree to these"
+    }
+  },
+  "Validations": {
+    "Login": {
+      "required": "Required",
+      "invalidEmail": "Please enter a valid email",
+      "invalidPhone": "Please enter a valid phone number"
+    }
+  },
+  "ServerError": {
+    "ACCOUNT_NOT_FOUND": "Account Not Found",
+    "INVALID_PASSWORD": "Invalid Password",
+    "TOO_MANY_LOGIN_ATTEMPTS": "Too many login attempts. Please try again after an hour."
+  },
+  "Reports": {
+    "Title": "Reports",
+    "orders": "Orders",
+    "products": "Products",
+    "transactions": "TRANSACTIONS",
+    "total_orders": "Total Orders",
+    "total_products": "Total Products",
+    "total_transactions": "Total Transactions"
+  }
+}

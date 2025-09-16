@@ -1,0 +1,241 @@
+{
+  "Sidebar": {
+    "Title": {
+      "products": "পণ্যসমূহ",
+      "orders": "অর্ডার এবং পর্যালোচনা",
+      "marketing": "মার্কেটিং সেন্টার",
+      "data_insight": "ডাটা ইনসাইট",
+      "learn_grow": "শিখুন এবং বৃদ্ধি করুন",
+      "store": "স্টোর",
+      "finance": "আর্থিক",
+      "support": "সমর্থন",
+      "my_account": "আমার অ্যাকাউন্ট"
+    },
+    "Sub_Title": {
+      "products": {
+        "manage": "পণ্য ম্যানেজ করুন",
+        "add": "পণ্য যোগ করুন"
+      },
+      "orders": {
+        "orders": "অর্ডারগুলি",
+        "returns": "আদান-প্রদান অর্ডার ফেরত দিন",
+        "reviews": "পর্যালোচনা"
+      },
+      "marketing": {
+        "campaign": "ক্যাম্পেইন",
+        "flash_sales": "ফ্ল্যাশ সেল"
+      },
+      "data_insight": {
+        "account_health": "অ্যাকাউন্ট হেলথ"
+      },
+      "learn_grow": {
+        "academy": "একাডেমী"
+      },
+      "store": {
+        "store_settings": "স্টোর সেটিংস"
+      },
+      "finance": {
+        "my_income": "আমার আয়"
+      },
+      "support": {
+        "help_center": "সাহায্য কেন্দ্র",
+        "live_chat": "লাইভ চ্যাট"
+      },
+      "my_account": {
+        "settings": "সেটিংস",
+        "account_settings": "অ্যাকাউন্ট সেটিংস",
+        "chat_settings": "চ্যাট সেটিংস"
+      }
+    },
+    "NavFooter": {
+      "my_account": "আমার অ্যাকাউন্ট",
+      "settings": "সেটিংস",
+      "profile": "প্রোফাইল",
+      "account_setting": "অ্যাকাউন্ট সেটিংস",
+      "chat_setting": "চ্যাট সেটিংস",
+      "logout": "প্রস্থান"
+    }
+  },
+  "Vendor": {
+    "Login": {
+      "Title": "পাসওয়ার্ড দিয়ে লগইন করুন",
+      "Placeholder": {
+        "username": "ইমেইল/ মোবাইল নম্বর",
+        "password": "পাসওয়ার্ড"
+      },
+      "Button": "লগইন",
+      "Footer": {
+        "reset": "পাসওয়ার্ড রিসেট করুন",
+        "create_new": "একটি নতুন অ্যাকাউন্ট তৈরি করুন"
+      }
+    },
+    "Signup": {
+      "Tabs_1": {
+        "Title": "এলাইট এ সাইন আপ করুন",
+        "Placeholder": {
+          "email": "ইমেইল লিখুন"
+        },
+        "Footer": {
+          "already_have": "আপনার কি ইতিমধ্যে একটি অ্যাকাউন্ট আছে? লগইন করতে ক্লিক করুন"
+        },
+        "Button": "ইমেইল দিয়ে যাচাই করুন"
+      },
+      "Tabs_2": {
+        "Title": "OTP কোড যাচাই করুন",
+        "Description": {
+          "sent_to": "6-সংখ্যার কোড লিখুন যা",
+          "sent_email": "ইমেইল এ পাঠানো হয়েছে",
+          "not_receive": "কোডটি পাননি?"
+        },
+        "Placeholder": {
+          "code": "6 সংখ্যার কোড",
+          "password": "নতুন পাসওয়ার্ড",
+          "cpassword": "পাসওয়ার্ড নিশ্চিত করুন"
+        }
+      },
+      "Tabs_3": {
+        "Title": "ব্যবসার তথ্য",
+        "Placeholder": {
+          "store_name": "দোকানের নাম",
+          "mobile": "মোবাইল নম্বর",
+          "vendor_name": "বিক্রেতার নাম"
+        }
+      },
+      "Button": {
+        "verify": "ইমেইল দিয়ে যাচাই করুন",
+        "next": "পরবর্তী",
+        "back": "পেছনে",
+        "send": "পাঠান",
+        "resend_in": "পুনরায় পাঠান"
+      }
+    }
+  },
+  "Error": {
+    "Login": {
+      "Validation": {
+        "Required": "প্রয়োজনীয়",
+        "InvalidEmail": "একটি বৈধ ইমেইল লিখুন",
+        "InvalidPhone": "একটি বৈধ মোবাইল নম্বর লিখুন"
+      },
+      "ServerError": {
+        "invalid_pass": "ভুল পাসওয়ার্ড",
+        "account_not_found": "অ্যাকাউন্ট পাওয়া যায়নি",
+        "login_too_attempts": "অনেকবার লগইন করার চেষ্টা করা হয়েছে। ৬০ মিনিট পর আবার চেষ্টা করুন।",
+        "account_block": "আপনার অ্যাকাউন্ট ব্লক করা হয়েছে"
+      }
+    },
+    "Signup": {
+      "Validation": {
+        "Required": "প্রয়োজনীয়",
+        "InvalidEmail": "একটি বৈধ ইমেইল লিখুন",
+        "InvalidPassword": "অন্তত একটি সংখ্যা অন্তত একটি প্রতীক অন্তত ৮টি অক্ষর",
+        "PasswordMatch": "পাসওয়ার্ড নিশ্চিত করা পাসওয়ার্ডের সাথে একই নয়।",
+        "OTP": "OTP অবশ্যই ৬ সংখ্যার হতে হবে"
+      },
+      "ServerError": {
+        "account_exist": "ব্যবহারকারীর অ্যাকাউন্টটি ইতিমধ্যেই বিদ্যমান।",
+        "account_not_found": "Account not found",
+        "login_too_attempts": "Too many login attempts. Please try again after 60 minutes.",
+        "account_block": "Your account is blocked"
+      }
+    }
+  },
+
+  "Setting": {
+    "Index": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "setting": "সেটিং"
+      },
+      "Label": {
+        "vendor_id": "বিক্রেতা আইডি",
+        "store_url": "স্টোর URL"
+      }
+    },
+    "Profile": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "setting": "সেটিং",
+        "profile": "বিক্রেতা প্রোফাইল"
+      },
+      "Label": {
+        "vendor_id": "ভেন্ডর আইডি",
+        "vendor_name": "নাম",
+        "email": "ইমেইল",
+        "phone": "ফোন নম্বর",
+        "store_name": "দোকানের নাম"
+      }
+    },
+    "Account_Setting": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "setting": "সেটিং",
+        "account_setting": "অ্যাকাউন্ট সেটিং"
+      },
+      "Label": {
+        "login_email": "লগইন ইমেইল ঠিকানা",
+        "login_phone": "লগইন ফোন নম্বর",
+        "password": "পাসওয়ার্ড"
+      }
+    },
+    "Business": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "setting": "সেটিং",
+        "business": "ব্যবসার তথ্য"
+      },
+      "Label": {
+        "vendor_type": "বিক্রেতার ধরন",
+        "legal_name": "আইনি নাম / ব্যবসার মালিকের নাম",
+        "legal_form": "আইনি ফর্ম",
+        "address": "ঠিকানা",
+        "city_town": "শহর / নগর",
+        "country": "দেশ/রিজিওন",
+        "person_charge_name": "দায়িত্বপ্রাপ্ত ব্যক্তির নাম",
+        "business_register": "বিজনেস রেজিস্ট্রেশন নাম্বার",
+        "upload_id": "আপলোড আইডি কপি - সামনের দিক",
+        "id_number": "জাতীয় পরিচয়পত্র নম্বর।"
+      }
+    },
+    "Bank": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "setting": "সেটিং",
+        "bank": "ব্যাংক অ্যাকাউন্ট"
+      },
+      "Label": {
+        "account_name": "অ্যাকাউন্টের নাম",
+        "account_number": "অ্যাকাউন্ট নাম্বার",
+        "bank_name": "ব্যাংকের নাম বা MFS",
+        "routing_number": "রাউটিং নম্বর",
+        "iban": "IBAN",
+        "branch_name": "শাখার নাম"
+      }
+    },
+    "Commission": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "setting": "সেটিং",
+        "commission": "কমিশন"
+      },
+      "Label": {
+        "commission": "Commission"
+      }
+    }
+  },
+  "Todo": {
+    "Index": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "business_setup": "পেমেন্ট পেতে ব্যাংক তথ্য যাচাই করুন!"
+      },
+      "Tabs_1": {
+        "Title": "বিক্রেতার ধরন",
+        "Label": {
+          "personal": "ব্যক্তিগত",
+          "business": "কর্পোরেট"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "Auth": {
+    "Login": {
+      "Title": "Login with Password",
+      "Placeholder": {
+        "username": "Email or Phone Number",
+        "password": "Password"
+      },
+      "Button": "Login",
+      "Footer": {
+        "new_account": "Don't have an account yet?",
+        "link": "Sign Up",
+        "reset": "Reset Password"
+      }
+    },
+    "Signup": {
+      "Tabs_1": {
+        "Title": "Sign up as a Elight vendor",
+        "Placeholder": {
+          "email": "Enter your email"
+        },
+        "Button": "Verify with EMAIL",
+        "Footer": {
+          "have_account": "Already have an account?",
+          "link": "Click to login"
+        }
+      },
+      "Tabs_2": {
+        "Title": "Enter the OTP Code",
+        "Placeholder": {
+          "otp": "Enter 6 digit OTP Code",
+          "new_pass": "New Password",
+          "c_pass": "Confirm Password"
+        },
+        "Description": {
+          "sent_to": "Enter the 6-digit code sent to:",
+          "sent_email": "in Email",
+          "not_receive": "Did not receive the code?"
+        },
+        "Button": {
+          "next": "Next",
+          "back": "Back",
+          "resend": "Resend",
+          "send": "Send"
+        }
+      },
+      "Tabs_3": {
+        "Title": "Shop Information",
+        "Placeholder": {
+          "shop_name": "Enter Shop Name",
+          "phone": "Enter Phone Number",
+          "full_name": "Enter Full Name"
+        },
+        "Button": {
+          "next": "Next",
+          "back": "Back",
+          "resend": "Resend",
+          "send": "Send"
+        }
+      }
+    },
+    "Privacy": {
+      "terms": "Terms & Conditions",
+      "privacy": "Privacy Policy",
+      "and": "and",
+      "click_login": "By clicking Login, you agree to these"
+    }
+  },
+  "Validations": {
+    "Signup": {
+      "email_required": "Email is Required",
+      "invalid_email": "Email Invalid",
+      "invalid_phone": "Phone Invalid",
+      "phone_required": "Phone is Required",
+      "store_name_required": "Store Name is Required",
+      "name_required": "Name is Required",
+      "code_required": "Code is Required",
+      "symbol": "At least 1 symbol",
+      "number": "At least 1 number",
+      "char": "At least 8 character",
+      "letter": "At least 1 character",
+      "confirmPassword": "Password not match"
+    },
+    "Login": {
+      "required": "Required",
+      "invalid_email": "Invalid email",
+      "invalid_phone": "Invalid phone"
+    }
+  },
+  "ServerError": {
+    "ACCOUNT_ALREADY_EXISTS": "An account with this email already exists",
+    "EMAIL_ALREADY_EXISTS": "An account with this email already exists",
+    "PHONE_ALREADY_EXISTS": "An account with this phone number already exists",
+    "STORE_NAME_ALREADY_EXISTS": "An account with this store name already exists",
+    "INVALID_PASSWORD": "Incorrect password"
+  }
+}

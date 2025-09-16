@@ -1,0 +1,65 @@
+{
+  "en-BD": {
+    "name": "English (Bangladesh)",
+    "code": "en-BD",
+    "dir": "ltr"
+  },
+  "Sidebar": {
+    "Title": {
+      "products": "Products",
+      "orders": "Orders and Reviews",
+      "marketing": "Marketing Center",
+      "data_insight": "Data Insight",
+      "learn_grow": "Learn and Grow",
+      "store": "Store",
+      "finance": "Finance",
+      "support": "Support",
+      "my_account": "My Account"
+    },
+    "Sub_Title": {
+      "products": {
+        "manage": "Manage Products",
+        "add": "Add New Product"
+      },
+      "orders": {
+        "orders": "Orders",
+        "returns": "Returns Orders",
+        "reviews": "Reviews"
+      },
+      "marketing": {
+        "campaign": "Campaign",
+        "flash_sales": "Flash Sales"
+      },
+      "data_insight": {
+        "account_health": "Account Health"
+      },
+      "learn_grow": {
+        "academy": "Academy"
+      },
+      "store": {
+        "store_settings": "Store Settings"
+      },
+      "finance": {
+        "my_income": "My Income"
+      },
+      "support": {
+        "help_center": "Help Center",
+        "live_chat": "Live Chat"
+      },
+      "my_account": {
+        "settings": "Settings",
+        "account_settings": "Account Settings",
+        "chat_settings": "Chat Settings"
+      }
+    },
+    "Footer": {
+      "profile": "Profile",
+      "account_settings": "Account Settings",
+      "chat_settings": "Chat Settings",
+      "logout": "Logout"
+    }
+  },
+  "shop": {
+    "shop_name": "ghorer bazar"
+  }
+}

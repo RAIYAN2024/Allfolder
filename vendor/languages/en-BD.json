@@ -1,0 +1,49 @@
+{
+  "Auth": {
+    "Login": {
+      "Title": "Login with Password",
+      "Placeholder": {
+        "username": "Email or Phone Number",
+        "password": "Password"
+      },
+      "Button": "Login",
+      "Footer": {
+        "new_account": "Don't have an account yet?",
+        "link": "Sign Up",
+        "reset": "Reset Password"
+      }
+    },
+    "Signup": {
+      "Tabs_1": {
+        "Title": "Sign up as a Elight vendor",
+        "Subtitle": "Sign up as a vendor to get started",
+        "Placeholder": {
+          "email": "Enter your email"
+        },
+        "Button": "Verify with EMAIL",
+        "Footer": {
+          "have_account": "Already have an account?",
+          "link": "Click to login"
+        }
+      }
+    },
+    "Privacy": {
+      "terms": "Terms & Conditions",
+      "privacy": "Privacy Policy",
+      "and": "and",
+      "click_login": "By clicking Login, you agree to these"
+    }
+  },
+  "Validations": {
+    "Login": {
+      "required": "Required",
+      "invalidEmail": "Please enter a valid email",
+      "invalidPhone": "Please enter a valid phone number"
+    }
+  },
+  "ServerError": {
+    "ACCOUNT_NOT_FOUND": "Account Not Found",
+    "INVALID_PASSWORD": "Invalid Password",
+    "TOO_MANY_LOGIN_ATTEMPTS": "Too many login attempts. Please try again after an hour."
+  }
+}

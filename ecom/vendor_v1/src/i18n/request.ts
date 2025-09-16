@@ -1,0 +1,14 @@
+import { getRequestConfig } from "next-intl/server";
+import { cookies } from "next/headers";
+
+export default getRequestConfig(async () => {
+  // Provide a static locale, fetch a user setting,
+  // read from `cookies()`, `headers()`, etc.
+  const cookiStore = await cookies();
+  const locale = cookiStore.get("vendor_locale")?.value || "bn-BD";
+
+  return {
+    locale,
+    messages: (await import(`../../locales/${locale}.json`)).default,
+  };
+});

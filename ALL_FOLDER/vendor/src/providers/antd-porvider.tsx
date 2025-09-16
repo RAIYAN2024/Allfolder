@@ -1,0 +1,14 @@
+"use client";
+import "@ant-design/v5-patch-for-react-19";
+import { AntdRegistry } from "@ant-design/nextjs-registry";
+import { ConfigProvider } from "antd";
+import { Theme } from "@/themes/antd-theme";
+export const AntdProvider = ({ children }: { children: React.ReactNode }) => {
+  return (
+    <>
+      <AntdRegistry>
+        <ConfigProvider theme={Theme}>{children}</ConfigProvider>
+      </AntdRegistry>
+    </>
+  );
+};

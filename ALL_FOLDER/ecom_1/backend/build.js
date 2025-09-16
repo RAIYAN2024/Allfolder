@@ -1,0 +1,15 @@
+import { build } from "esbuild";
+import { nodeExternalsPlugin } from "esbuild-node-externals";
+build({
+  entryPoints: ["src/server.ts"],
+  bundle: true,
+  platform: "node",
+  target: ["node20"],
+  outdir: "dist/server.js",
+  format: "esm",
+  alias: {
+    "@": "./src",
+  },
+  plugins: [nodeExternalsPlugin()],
+  logLevel: "info",
+}).catch(() => process.exit(1));

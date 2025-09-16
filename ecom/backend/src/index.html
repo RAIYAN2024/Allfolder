@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Socket.IO Chat</title>
+  </head>
+  <body>
+    <div class="container mx-auto mt-20 p-2">
+      <form
+        action=""
+        id="form"
+        class="bg-gray-200 p-2 rounded-md flex flex-col h-96"
+      >
+        <ul id="messages" class="flex-1 overflow-auto mb-2 p-2 space-y-1"></ul>
+
+        <div class="flex gap-1">
+          <textarea
+            type="text"
+            id="input"
+            class="w-full p-2 border border-gray-300 rounded-md py-2"
+            placeholder="Type a message..."
+            cols="1"
+            rows="1"
+          ></textarea>
+          <button class="bg-blue-500 text-white p-2 rounded-md">Send</button>
+        </div>
+      </form>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script>
+      const socket = io();
+
+      const form = document.getElementById("form");
+      const input = document.getElementById("input");
+      const messages = document.getElementById("messages");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        if (input.value.trim()) {
+          socket.emit("chat message", input.value.trim());
+          input.value = "";
+        }
+      });
+
+      socket.on("chat message", (msg) => {
+        const li = document.createElement("li");
+        li.textContent = msg;
+        li.className =
+          "bg-white max-w-full w-50 p-2 rounded shadow break-words";
+        messages.appendChild(li);
+        // Scroll the messages container
+        messages.scrollTop = messages.scrollHeight;
+      });
+    </script>
+  </body>
+</html>

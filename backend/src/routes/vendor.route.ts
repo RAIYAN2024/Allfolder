@@ -1,0 +1,12 @@
+import vendorControllers from "@/controllers/vendorControllers";
+import { VerifyAuth } from "@/middlewares/auth.middleware";
+import { Router } from "express";
+const router = Router();
+router.post("/vendor/send-otp", vendorControllers.SendOTP);
+router.post("/vendor/verify-otp", vendorControllers.VerifyOTP);
+router.post("/vendor/signup", vendorControllers.Signup);
+router.post("/vendor/login", vendorControllers.Login);
+router.post("/vendor/refresh", vendorControllers.Refresh);
+router.post("/vendor/logout", vendorControllers.Logout);
+router.get("/vendor/profile", VerifyAuth, vendorControllers.Profile);
+export default router;

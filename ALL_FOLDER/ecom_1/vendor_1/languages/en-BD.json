@@ -1,0 +1,29 @@
+{
+  "Vendor": {
+    "Login": {
+      "Header_Title": "Vendor - Login",
+      "Tabs_1": {
+        "Title": "Login with Password",
+        "Placeholder": {
+          "username": "Email/Phone Number",
+          "password": "Password"
+        },
+        "Button": {
+          "login": "Login"
+        },
+        "Footer": {
+          "reset": "Reset Password",
+          "create": "Create a new account"
+        },
+        "Error": {
+          "too_many": "Too many login attempts. Please try again after 15 minutes.",
+          "not_found_account": "Account not Found",
+          "not_match": "Password does not match",
+          "invalid_email": "Please enter a valid email",
+          "invalid_phone": "Invalid Bangladeshi phone number",
+          "required": "Required"
+        }
+      }
+    }
+  }
+}

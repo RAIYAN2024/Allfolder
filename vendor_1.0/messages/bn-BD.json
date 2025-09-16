@@ -1,0 +1,169 @@
+{
+  "Vendor": {
+    "Login": {
+      "Title": "পাসওয়ার্ড দিয়ে লগইন করুন",
+      "Placeholder": {
+        "username": "ইমেইল/ মোবাইল নম্বর",
+        "password": "পাসওয়ার্ড"
+      },
+      "Button": "লগইন",
+      "Footer": {
+        "reset": "পাসওয়ার্ড রিসেট করুন",
+        "create_new": "একটি নতুন অ্যাকাউন্ট তৈরি করুন"
+      }
+    }
+  },
+  "Validation": {
+    "Login": {
+      "Required": "প্রয়োজনীয়",
+      "InvalidPhone": "একটি বৈধ ফোন নম্বর লিখুন",
+      "InvalidEmail": "একটি বৈধ ইমেল লিখুন"
+    }
+  },
+  "ServerError": {
+    "ACCOUNT_NOT_FOUND": "অ্যাকাউন্ট পাওয়া যায়নি",
+    "INVALID_PASSWORD": "ভুল পাসওয়ার্ড",
+    "TOO_MANY_LOGIN_ATTEMPTS": "অনেকবার লগইন করার চেষ্টা করা হয়েছে। এক ঘন্টা পরে আবার চেষ্টা করুন।"
+  },
+  "Setting": {
+    "Index": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "setting": "সেটিং"
+      },
+      "Label": {
+        "vendor_id": "বিক্রেতা আইডি",
+        "store_url": "স্টোর URL"
+      }
+    },
+    "Profile": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "setting": "সেটিং",
+        "profile": "বিক্রেতা প্রোফাইল"
+      },
+      "Label": {
+        "vendor_id": "ভেন্ডর আইডি",
+        "vendor_name": "নাম",
+        "email": "ইমেইল",
+        "phone": "ফোন নম্বর",
+        "store_name": "দোকানের নাম",
+        "approval_status": "অ্যাপ্রোভাল স্ট্যাটাস",
+        "join_date": "যোগদানের তারিখ"
+      }
+    },
+    "Account_Setting": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "setting": "সেটিং",
+        "account_setting": "অ্যাকাউন্ট সেটিং"
+      },
+      "Label": {
+        "login_email": "লগইন ইমেইল ঠিকানা",
+        "login_phone": "লগইন ফোন নম্বর",
+        "password": "পাসওয়ার্ড"
+      }
+    },
+    "Business": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "setting": "সেটিং",
+        "business": "ব্যবসার তথ্য"
+      },
+      "Label": {
+        "vendor_type": "বিক্রেতার ধরন",
+        "legal_name": "আইনি নাম / ব্যবসার মালিকের নাম",
+        "legal_form": "আইনি ফর্ম",
+        "address": "ঠিকানা",
+        "city_town": "শহর / নগর",
+        "country": "দেশ/রিজিওন",
+        "person_charge_name": "দায়িত্বপ্রাপ্ত ব্যক্তির নাম",
+        "business_register": "বিজনেস রেজিস্ট্রেশন নাম্বার",
+        "upload_id": "আপলোড আইডি কপি - সামনের দিক",
+        "id_number": "জাতীয় পরিচয়পত্র নম্বর।"
+      }
+    },
+    "Bank": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "setting": "সেটিং",
+        "bank": "ব্যাংক অ্যাকাউন্ট"
+      },
+      "Label": {
+        "account_name": "অ্যাকাউন্টের নাম",
+        "account_number": "অ্যাকাউন্ট নাম্বার",
+        "bank_name": "ব্যাংকের নাম বা MFS",
+        "routing_number": "রাউটিং নম্বর",
+        "iban": "IBAN",
+        "branch_name": "শাখার নাম"
+      }
+    },
+    "Commission": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "setting": "সেটিং",
+        "commission": "কমিশন"
+      },
+      "Label": {
+        "commission": "Commission"
+      }
+    }
+  },
+  "Sidebar": {
+    "Title": {
+      "products": "পণ্যসমূহ",
+      "orders": "অর্ডার এবং পর্যালোচনা",
+      "marketing": "মার্কেটিং সেন্টার",
+      "data_insight": "ডাটা ইনসাইট",
+      "learn_grow": "শিখুন এবং বৃদ্ধি করুন",
+      "store": "স্টোর",
+      "finance": "আর্থিক",
+      "support": "সমর্থন",
+      "my_account": "আমার অ্যাকাউন্ট"
+    },
+    "Sub_Title": {
+      "products": {
+        "manage": "পণ্য ম্যানেজ করুন",
+        "add": "পণ্য যোগ করুন"
+      },
+      "orders": {
+        "orders": "অর্ডারগুলি",
+        "returns": "আদান-প্রদান অর্ডার ফেরত দিন",
+        "reviews": "পর্যালোচনা"
+      },
+      "marketing": {
+        "campaign": "ক্যাম্পেইন",
+        "flash_sales": "ফ্ল্যাশ সেল"
+      },
+      "data_insight": {
+        "account_health": "অ্যাকাউন্ট হেলথ"
+      },
+      "learn_grow": {
+        "academy": "একাডেমী"
+      },
+      "store": {
+        "store_settings": "স্টোর সেটিংস"
+      },
+      "finance": {
+        "my_income": "আমার আয়"
+      },
+      "support": {
+        "help_center": "সাহায্য কেন্দ্র",
+        "live_chat": "লাইভ চ্যাট"
+      },
+      "my_account": {
+        "settings": "সেটিংস",
+        "account_settings": "অ্যাকাউন্ট সেটিংস",
+        "chat_settings": "চ্যাট সেটিংস"
+      }
+    },
+    "NavFooter": {
+      "my_account": "আমার অ্যাকাউন্ট",
+      "settings": "সেটিংস",
+      "profile": "প্রোফাইল",
+      "account_setting": "অ্যাকাউন্ট সেটিংস",
+      "chat_setting": "চ্যাট সেটিংস",
+      "logout": "প্রস্থান"
+    }
+  }
+}

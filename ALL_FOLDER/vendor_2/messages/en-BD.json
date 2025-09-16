@@ -1,0 +1,107 @@
+{
+  "Sidebar": {
+    "Title": {
+      "products": "Products",
+      "orders": "Orders and Reviews",
+      "marketing": "Marketing Center",
+      "data_insight": "Data Insight",
+      "learn_grow": "Learn and Grow",
+      "store": "Store",
+      "finance": "Finance",
+      "support": "Support",
+      "my_account": "My Account"
+    },
+    "Sub_Title": {
+      "products": {
+        "manage": "Manage Products",
+        "add": "Add New Product"
+      },
+      "orders": {
+        "orders": "Orders",
+        "returns": "Returns Orders",
+        "reviews": "Reviews"
+      },
+      "marketing": {
+        "campaign": "Campaign",
+        "flash_sales": "Flash Sales"
+      },
+      "data_insight": {
+        "account_health": "Account Health"
+      },
+      "learn_grow": {
+        "academy": "Academy"
+      },
+      "store": {
+        "store_settings": "Store Settings"
+      },
+      "finance": {
+        "my_income": "My Income"
+      },
+      "support": {
+        "help_center": "Help Center",
+        "live_chat": "Live Chat"
+      },
+      "my_account": {
+        "settings": "Settings",
+        "account_settings": "Account Settings",
+        "chat_settings": "Chat Settings"
+      }
+    },
+    "NavFooter": {
+      "my_account": "My Account",
+      "settings": "Settings",
+      "profile": "Profile",
+      "account_setting": "Account Settings",
+      "chat_setting": "Chat Settings",
+      "logout": "Logout"
+    }
+  },
+  "Vendor": {
+    "Login": {
+      "Title": "Vendor | Login",
+      "Tabs_1": {
+        "Title": "Login with Password",
+        "Placeholder": {
+          "username": "Email/Phone Number",
+          "password": "Password"
+        },
+        "Footer": {
+          "reset": "Reset Password",
+          "create_account": "Create an new account"
+        }
+      },
+      "Tabs_2": {
+        "Title": "Forgot Password"
+      },
+      "Tabs_3": {
+        "Title": "Set New Password",
+        "Placeholder": {
+          "code": "6 digit OTP code",
+          "password": "Password",
+          "cpassword": "Confirm Password"
+        },
+        "Description": {
+          "send": "Enter the 6-digit code that was sent."
+        }
+      }
+    },
+    "Button": {
+      "login": "Login",
+      "send_email": " Send OTP via Email",
+      "next": "Next",
+      "back": "Back"
+    }
+  },
+
+  "Client_Side_Error": {
+    "required": "Required",
+    "invalid_username": "Must be a valid email or phone number.",
+    "invalid_email": "Must be a valid email address.",
+    "otp_valid": "OTP must be exactly 6 digits",
+    "min_pass": "Password must be at least 8 characters",
+    "number_pass": "Must contain at least one number",
+    "symbol_pass": "Must contain at least one symbol",
+    "cpass": "Confirm Password is not the same with Password"
+  },
+  "Server_Side_Error": {}
+}

@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "Title": {
+      "settingTitle": "সেটিং - Elight Vendor Center",
+      "profile": "বিক্রেতা প্রোফাইল - Elight Vendor Center",
+      "account": "অ্যাকাউন্ট সেটিং - Elight Vendor Center",
+      "login": "Elight Vendor Center | লগইন",
+      "signup": "Elight Vendor Center | সাইন আপ",
+      "publish": "পণ্য যুক্ত করুন - Elight Vendor Center"
+    },
+    "Description": {}
+  },
+  "Vendor": {
+    "Login": {
+      "Title": "পাসওয়ার্ড দিয়ে লগইন করুন",
+      "Placeholder": {
+        "username": "ইমেইল/মোবাইল নম্বর",
+        "password": "পাসওয়ার্ড"
+      },
+      "Footer": {
+        "reset": "পাসওয়ার্ড রিসেট করুন",
+        "create_new": "একটি নতুন অ্যাকাউন্ট তৈরি করুন"
+      },
+      "Button": {
+        "login": "লগইন"
+      }
+    },
+    "Signup": {
+      "Title": "বিক্রেতা হিসেবে সাইন আপ করুন",
+      "Placeholder": {
+        "email": "ইমেল ঠিকানা লিখুন"
+      },
+      "Footer": {
+        "login": " আপনার কি ইতিমধ্যে একটি অ্যাকাউন্ট আছে? লগইন করতে ক্লিক করুন"
+      },
+      "Button": {
+        "verify": "ইমেইল দিয়ে যাচাই করুন"
+      },
+
+      "VerifyOTP": {
+        "Title": "কোড যাচাই করুন",
+        "Description": {
+          "sent_to": "6-সংখ্যার কোড লিখুন যা",
+          "sent_email": "ইমেইল এ পাঠানো হয়েছে",
+          "not_receive": "কোডটি পাননি?"
+        },
+        "Placeholder": {
+          "code": "6 সংখ্যার কোড",
+          "password": "পাসওয়ার্ড",
+          "cpassword": "পাসওয়ার্ড নিশ্চিত করুন"
+        },
+        "Footer": {
+          "not_receive": "কোডটি পাননি?"
+        },
+        "Button": {
+          "next": "পরবর্তী",
+          "back": "পিছনে",
+          "send": "পাঠান"
+        }
+      },
+      "StoreInfo": {
+        "Title": "দোকানের নাম",
+        "Placeholder": {
+          "store_name": "দোকানের নাম",
+          "mobile": "মোবাইল নম্বর লিখুন",
+          "vendor_name": "ব্যবহারকারীর নাম লিখুন"
+        },
+        "Button": {
+          "next": "পরবর্তী",
+          "back": "পিছনে"
+        }
+      }
+    },
+    "Reset": {
+      "Title": "পাসওয়ার্ড রিসেট করুন",
+      "Placeholder": {
+        "email": "ইমেইল"
+      },
+      "Button": {
+        "send": "ইমেলের মাধ্যমে OTP পাঠান",
+        "back": "পিছনে"
+      }
+    },
+    "Password": {
+      "Title": "পাসওয়ার্ড সেট করুন",
+      "Placeholder": {
+        "code": "6 সংখ্যার কোড",
+        "password": "পাসওয়ার্ড",
+        "cpassword": "পাসওয়ার্ড নিশ্চিত করুন"
+      },
+      "Button": {
+        "change": "পাসওয়ার্ড পরিবর্তন করুন",
+        "back": "পিছনে"
+      }
+    }
+  },
+  "Product": {
+    "Publish": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "manage": "পণ্য ম্যানেজ করুন",
+        "add": "পণ্য যুক্ত করুন"
+      },
+      "Title": {
+        "basic": "মৌলিক তথ্য",
+        "specification": "পণ্যের বিশেষত্ব",
+        "price": "মূল্য, স্টক এবং ভিন্ন ধরনের",
+        "description": "পণ্যের বিবরণ",
+        "shipping": "শিপিং এবং ওয়ারেন্টি"
+      },
+      "Label": {
+        "name": "পণ্যের নাম",
+        "category": "ক্যাটাগরি",
+        "images": "পণ্যের ছবি",
+        "video": "ভিডিও"
+      },
+      "Placeholder": {
+        "name": "যেমনঃ Nikon Coolpix A300 ডিজিটাল ক্যামেরা"
+      },
+      "Button": {
+        "submit": "জমা দিন",
+        "cancel": "বাতিল",
+        "locale_change": "একাধিক ভাষা সেট করুন"
+      }
+    }
+  },
+  "Setting": {
+    "Index": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "setting": "সেটিং"
+      },
+      "Label": {
+        "vendor_id": "বিক্রেতা আইডি",
+        "store_url": "স্টোর URL"
+      }
+    },
+    "Profile": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "setting": "সেটিং",
+        "profile": "বিক্রেতা প্রোফাইল"
+      },
+      "Label": {
+        "vendor_id": "ভেন্ডর আইডি",
+        "vendor_name": "নাম",
+        "email": "ইমেইল",
+        "phone": "ফোন নম্বর",
+        "store_name": "দোকানের নাম"
+      }
+    },
+    "Account_Setting": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "setting": "সেটিং",
+        "account_setting": "অ্যাকাউন্ট সেটিং"
+      },
+      "Label": {
+        "login_email": "লগইন ইমেইল ঠিকানা",
+        "login_phone": "লগইন ফোন নম্বর",
+        "password": "পাসওয়ার্ড"
+      }
+    },
+    "Business": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "setting": "সেটিং",
+        "business": "ব্যবসার তথ্য"
+      },
+      "Label": {
+        "vendor_type": "বিক্রেতার ধরন"
+      }
+    }
+  }
+}

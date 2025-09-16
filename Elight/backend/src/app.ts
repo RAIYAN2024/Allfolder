@@ -1,0 +1,15 @@
+import "dotenv/config";
+import express from "express";
+import { createServer } from "http";
+import cookieParser from "cookie-parser";
+import DBConnect from "@/config/db";
+import helmet from "helmet";
+DBConnect();
+const app = express();
+// app.enable("trust proxy");
+app.use(express.json());
+app.use(helmet());
+app.use(cookieParser());
+app.use("/api", (await import("@/routes/vendor.route")).default);
+const server = createServer(app);
+server.listen(process.env.PORT);

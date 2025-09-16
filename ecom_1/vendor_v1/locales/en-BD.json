@@ -1,0 +1,35 @@
+{
+  "Product": {
+    "Publish": {
+      "Breacrumb": {
+        "home": "Home",
+        "manage": "Manage Products",
+        "add": "Add Product"
+      },
+      "Title": {
+        "basic_info": "Basic Information",
+        "specification": "Product Specification",
+        "price_variant": "Price, Stock & Variants",
+        "description": "Product Description",
+        "shipping": "Shipping & Warranty"
+      },
+      "Label": {
+        "name": "Product Name"
+      },
+      "Placeholder": {
+        "name": "Ex. Canon 700d DSLR Camera"
+      },
+      "Button": {
+        "submit": "Submit",
+        "cancel": "Cancel",
+        "toggle_language": "Set Multiple Language"
+      }
+    }
+  },
+  "Validations": {
+    "Publish": {
+      "required": "The field value is required",
+      "image_required": "The field value is required, Image is missing. Please upload at least 1 image."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "Vendor": {
+    "Login": {
+      "Title": "Login with Password",
+      "Placeholder": {
+        "username": "Email/ Mobile Number",
+        "password": "Password"
+      },
+      "Button": "Login",
+      "Footer": {
+        "reset": "Reset password",
+        "create_new": "Don’t have an account?"
+      }
+    }
+  },
+  "Validation": {
+    "Login": {
+      "Required": "Required",
+      "InvalidPhone": "Please enter a valid phone number",
+      "InvalidEmail": "Please enter a valid email"
+    }
+  },
+  "ServerError": {
+    "ACCOUNT_NOT_FOUND": "Account Not Found",
+    "INVALID_PASSWORD": "Invalid Password",
+    "TOO_MANY_LOGIN_ATTEMPTS": "Too many login attempts. Please try again after an hour."
+  }
+}

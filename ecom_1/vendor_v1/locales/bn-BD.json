@@ -1,0 +1,35 @@
+{
+  "Product": {
+    "Publish": {
+      "Breacrumb": {
+        "home": "বাড়ি",
+        "manage": "পণ্য ম্যানেজ করুন",
+        "add": "পণ্য যুক্ত করুন"
+      },
+      "Title": {
+        "basic_info": "মৌলিক তথ্য",
+        "specification": "পণ্যের বিশেষত্ব",
+        "price_variant": "মূল্য, স্টক এবং ভিন্ন ধরনের",
+        "description": "পণ্যের বিবরণ",
+        "shipping": "শিপিং এবং ওয়ারেন্টি"
+      },
+      "Label": {
+        "name": "পণ্যের নাম"
+      },
+      "Placeholder": {
+        "name": "যেমনঃ Canon 700d DSLR Camera"
+      },
+      "Button": {
+        "submit": "জমা দিন",
+        "cancel": "বাতিল",
+        "toggle_language": "একাধিক ভাষা সেট করুন"
+      }
+    }
+  },
+  "Validations": {
+    "Publish": {
+      "required": "ফিল্ডের মান প্রয়োজন",
+      "image_required": "ফিল্ডের মান প্রয়োজন, কোনও ছবি নেই. অনুগ্রহ করে অন্তত ১টি ছবি আপলোড করুন।"
+    }
+  }
+}

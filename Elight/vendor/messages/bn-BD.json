@@ -1,0 +1,28 @@
+{
+  "Vendor": {
+    "Login": {
+      "Title": "পাসওয়ার্ড দিয়ে লগইন করুন",
+      "Placeholder": {
+        "username": "ইমেইল/ মোবাইল নম্বর",
+        "password": "পাসওয়ার্ড"
+      },
+      "Button": "লগইন",
+      "Footer": {
+        "reset": "পাসওয়ার্ড রিসেট করুন",
+        "create_new": "একটি নতুন অ্যাকাউন্ট তৈরি করুন"
+      }
+    }
+  },
+  "Validation": {
+    "Login": {
+      "Required": "প্রয়োজনীয়",
+      "InvalidPhone": "একটি বৈধ ফোন নম্বর লিখুন",
+      "InvalidEmail": "একটি বৈধ ইমেল লিখুন"
+    }
+  },
+  "ServerError": {
+    "ACCOUNT_NOT_FOUND": "অ্যাকাউন্ট পাওয়া যায়নি",
+    "INVALID_PASSWORD": "ভুল পাসওয়ার্ড",
+    "TOO_MANY_LOGIN_ATTEMPTS": "অনেকবার লগইন করার চেষ্টা করা হয়েছে। এক ঘন্টা পরে আবার চেষ্টা করুন।"
+  }
+}

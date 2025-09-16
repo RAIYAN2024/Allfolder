@@ -1,0 +1,115 @@
+{
+  "Sidebar": {
+    "Title": {
+      "products": "পণ্যসমূহ",
+      "orders": "অর্ডার এবং পর্যালোচনা",
+      "marketing": "মার্কেটিং সেন্টার",
+      "data_insight": "ডাটা ইনসাইট",
+      "learn_grow": "শিখুন এবং বৃদ্ধি করুন",
+      "store": "স্টোর",
+      "finance": "আর্থিক",
+      "support": "সমর্থন",
+      "my_account": "আমার অ্যাকাউন্ট"
+    },
+    "Sub_Title": {
+      "products": {
+        "manage": "পণ্য ম্যানেজ করুন",
+        "add": "পণ্য যোগ করুন"
+      },
+      "orders": {
+        "orders": "অর্ডারগুলি",
+        "returns": "আদান-প্রদান অর্ডার ফেরত দিন",
+        "reviews": "পর্যালোচনা"
+      },
+      "marketing": {
+        "campaign": "ক্যাম্পেইন",
+        "flash_sales": "ফ্ল্যাশ সেল"
+      },
+      "data_insight": {
+        "account_health": "অ্যাকাউন্ট হেলথ"
+      },
+      "learn_grow": {
+        "academy": "একাডেমী"
+      },
+      "store": {
+        "store_settings": "স্টোর সেটিংস"
+      },
+      "finance": {
+        "my_income": "আমার আয়"
+      },
+      "support": {
+        "help_center": "সাহায্য কেন্দ্র",
+        "live_chat": "লাইভ চ্যাট"
+      },
+      "my_account": {
+        "settings": "সেটিংস",
+        "account_settings": "অ্যাকাউন্ট সেটিংস",
+        "chat_settings": "চ্যাট সেটিংস"
+      }
+    },
+    "NavFooter": {
+      "my_account": "আমার অ্যাকাউন্ট",
+      "settings": "সেটিংস",
+      "profile": "প্রোফাইল",
+      "account_setting": "অ্যাকাউন্ট সেটিংস",
+      "chat_setting": "চ্যাট সেটিংস",
+      "logout": "প্রস্থান"
+    }
+  },
+  "Auth": {
+    "Login": {
+      "Title": "পাসওয়ার্ড দিয়ে লগইন করুন",
+      "Placeholder": {
+        "username": "ইমেইল বা ফোন নম্বর",
+        "password": "পাসওয়ার্ড"
+      },
+      "Button": "লগইন",
+      "Footer": {
+        "new_account": "এখনও কোন অ্যাকাউন্ট নেই?",
+        "link": "সাইন আপ করুন",
+        "reset": "পাসওয়ার্ড রিসেট করুন"
+      }
+    },
+    "Signup": {
+      "Tabs_1": {
+        "Title": "এলাইট এ সাইন আপ করুন",
+        "Subtitle": "সাইন আপ করুন, আপনার প্রথম স্টেপ",
+        "Placeholder": {
+          "email": "আপনার ইমেইল লিখুন"
+        },
+        "Button": "ইমেইল এর মাধ্যমে যাচাই করুন",
+        "Footer": {
+          "have_account": "ইতিমধ্যে একটি অ্যাকাউন্ট আছে?",
+          "link": "লগইন করতে ক্লিক করুন"
+        }
+      }
+    },
+    "Privacy": {
+      "terms": "শর্ত & নীতিমালা",
+      "privacy": "প্রাইভেসি পলিসি",
+      "and": "এবং",
+      "click_login": "পরবর্তীতে ক্লিক করার মাধ্যমে, আপনি এখানে সম্মতি দিচ্ছেন"
+    }
+  },
+  "Validations": {
+    "Login": {
+      "required": "প্রয়োজনীয়",
+      "invalidEmail": "একটি বৈধ ইমেইল লিখুন",
+      "invalidPhone": "একটি বৈধ ফোন নাম্বার লিখুন"
+    }
+  },
+  "ServerError": {
+    "ACCOUNT_NOT_FOUND": "অ্যাকাউন্ট পাওয়া যায়নি",
+    "INVALID_PASSWORD": "ভুল পাসওয়ার্ড",
+    "TOO_MANY_LOGIN_ATTEMPTS": "অনেকবার লগইন করার চেষ্টা করা হয়েছে। এক ঘন্টা পরে আবার চেষ্টা করুন।"
+  },
+  "Reports": {
+    "Title": "রিপোর্টস",
+    "orders": "অর্ডারস",
+    "products": "প্রোডাক্টস",
+    "transactions": "ট্রানজেকশনস",
+    "total_orders": "মোট অর্ডারস",
+    "total_products": "মোট প্রোডাক্টস",
+    "total_transactions": "মোট ট্রানজেকশনস"
+  }
+}

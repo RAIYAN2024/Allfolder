@@ -1,0 +1,29 @@
+{
+  "Vendor": {
+    "Login": {
+      "Header_Title": "ভেন্ডর - লগইন",
+      "Tabs_1": {
+        "Title": "পাসওয়ার্ড দিয়ে লগইন করুন",
+        "Placeholder": {
+          "username": "ইমেইল/ফোন নম্বর",
+          "password": "পাসওয়ার্ড"
+        },
+        "Button": {
+          "login": "লগইন"
+        },
+        "Footer": {
+          "reset": "পাসওয়ার্ড রিসেট করুন",
+          "create": "একটি নতুন অ্যাকাউন্ট তৈরি করুন"
+        },
+        "Error": {
+          "too_many": "অনেকবার লগইন করার চেষ্টা করা হয়েছে। ১৫ মিনিট পর আবার চেষ্টা করুন",
+          "not_found_account": "এই অ্যাকাউন্ট পাওয়া যায়নি",
+          "not_match": "পাসওয়ার্ডটি মিলছে না",
+          "invalid_email": "দয়া করে একটি বৈধ ইমেল লিখুন",
+          "invalid_phone": "Invalid Bangladeshi phone number",
+          "required": "প্রয়োজনীয়"
+        }
+      }
+    }
+  }
+}
